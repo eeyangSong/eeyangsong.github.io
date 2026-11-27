@@ -57,6 +57,8 @@ h1 { margin-bottom: 4px; font: 400 54px/1.15 var(--font); letter-spacing: -1.5px
 .home-page { display: flex; flex-direction: column; min-height: 100svh; }
 .home-page .home { flex: 1; }
 .home-page .bio h1 { margin-bottom: 28px; }
+.home-page .site-nav a { font-size: 16px; }
+.home-page .profile-meta { font-size: 17px; }
 .home-page .profile-meta a { display: block; width: fit-content; }
 .home-page .footer-inner { justify-content: center; text-align: center; }
 .inner-page { max-width: 920px; padding-top: 65px; padding-bottom: 80px; }
@@ -107,6 +109,7 @@ details p { font-size: 16px; margin: 0 0 9px; color: var(--muted); }
 .research-page .paper:last-child { border-bottom: 0; padding-bottom: 0; }
 .research-page .paper h3 { margin: 0 0 9px; color: var(--green); font: 600 21px/1.45 var(--font); text-wrap: balance; }
 .research-page .collaborators { color: var(--ink); font: 400 17px/1.65 var(--font); white-space: nowrap; }
+.research-page .paper-link { font: 400 17px/1.65 var(--font); white-space: nowrap; }
 .research-page .authors { margin-bottom: 3px; font: 17px/1.65 var(--font); }
 .research-page .paper-status { margin: 0 0 10px; font: 17px/1.65 var(--font); color: var(--muted); }
 .research-page .paper-description { max-width: none; margin-bottom: 0; font: 17px/1.7 var(--font); }
@@ -129,6 +132,8 @@ details p { font-size: 16px; margin: 0 0 9px; color: var(--muted); }
   .wordmark { font-size: 22px; }
   .site-nav { gap: 19px; }
   .site-nav a { font-size: 10px; letter-spacing: 1px; }
+  .home-page .site-nav a { font-size: 14px; }
+  .home-page .profile-meta { font-size: 15px; }
   .page { width: calc(100% - 48px); }
   .home { padding-top: 38px; padding-bottom: 45px; }
   .intro-grid { display: flex; flex-direction: column; gap: 32px; }
